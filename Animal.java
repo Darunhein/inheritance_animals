@@ -2,19 +2,18 @@ public class Animal {
 
     //Atributes
     protected String nombre;
-    protected String salario;
+    protected int edad;
 
     //Construct
-    public Empleado (String nombre, String salario){
+    public Empleado (String nombre, int edad){
         this.nombre = nombre;
-        this.salario = salario;
+        this.edad = edad;
     }
 
     //ShowInfo
-    public void calcularSalario() {
-        System.out.println("Hola!, Empleado sin bono");   
-        System.out.println("Nombre: " + this.nombre);   
-        System.out.println("Salario: " + this.salario);
+    public void hacerSonido() {
+        System.out.println("El animal: " + this.nombre + "Hace un Sonido");   
+        System.out.println("Edad: " + this.edad);
         System.out.println("\n");
     }
 }
