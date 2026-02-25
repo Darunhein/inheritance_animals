@@ -1,4 +1,4 @@
-public class Bono extends Empleado {
+public class Raza extends Animal {
 
     //Atributes
     protected String raza;
@@ -16,7 +16,7 @@ public class Bono extends Empleado {
     public void hacerSonido() {
         System.out.println("El animal: " + this.nombre + "Hace un Sonido");   
         System.out.println("Edad: " + this.edad);
-        System.out.println("La Raza del" + this.nombre + " es: " + this.raza);
+        System.out.println("La Raza es: " + this.raza);
         System.out.println("\n");
     }
 }
