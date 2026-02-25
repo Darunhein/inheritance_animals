@@ -4,6 +4,6 @@ public class Main {
         Animal cuervo = new Animal ("Jose", 10);
         cuervo.hacerSonido();
         Raza vaca = new Raza("Perla", 20, "Mamifero");
-        juan.hacerSonido();
+        vaca.hacerSonido();
     }
 }
