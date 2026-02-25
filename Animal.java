@@ -5,7 +5,7 @@ public class Animal {
     protected int edad;
 
     //Construct
-    public Empleado (String nombre, int edad){
+    public Animal (String nombre, int edad){
         this.nombre = nombre;
         this.edad = edad;
     }
