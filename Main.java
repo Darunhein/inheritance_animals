@@ -3,7 +3,7 @@ public class Main {
         
         Animal cuervo = new Animal ("Jose", 10);
         cuervo.hacerSonido();
-        Bono juan = new Bono("juan", "$3k a la semana", 1000);
+        Raza vaca = new Raza("Perla", 20, "Mamifero");
         juan.hacerSonido();
     }
 }
