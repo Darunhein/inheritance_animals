@@ -1,23 +1,22 @@
 public class Bono extends Empleado {
 
     //Atributes
-    protected int bono;
+    protected String raza;
 
     //Construct Calling the parent
-    public Bono (String nombre, String salario, int bono) {
+    public Bono (String nombre, int edad, String raza) {
         
-        super(nombre, salario);
+        super(nombre, edad);
 
-        this.bono = bono;
+        this.raza = raza;
     }
 
     //Override Method
     @Override
-    public void calcularSalario() {
-        System.out.println("Hola!, Empleado con bono");   
-        System.out.println("Nombre: " + this.nombre);   
-        System.out.println("Salario: " + this.salario);
-        System.out.println("Bono: " + this.bono);
+    public void hacerSonido() {
+        System.out.println("El animal: " + this.nombre + "Hace un Sonido");   
+        System.out.println("Edad: " + this.edad);
+        System.out.println("La Raza del" + this.nombre + " es: " + this.raza);
         System.out.println("\n");
     }
 }
