@@ -4,7 +4,7 @@ public class Bono extends Empleado {
     protected String raza;
 
     //Construct Calling the parent
-    public Bono (String nombre, int edad, String raza) {
+    public Raza (String nombre, int edad, String raza) {
         
         super(nombre, edad);
 
